@@ -1,0 +1,12 @@
+{
+  "raw_rows": 1826,
+  "duplicates_dropped": 0,
+  "bad_price_rows_dropped": 0,
+  "ohlc_repairs": 0,
+  "missing_days_filled": 0,
+  "missing_dates": [],
+  "extreme_moves_flagged": [],
+  "final_rows": 1826,
+  "first_date": "2021-01-01",
+  "last_date": "2025-12-31"
+}
